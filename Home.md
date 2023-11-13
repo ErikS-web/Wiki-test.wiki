@@ -7,7 +7,7 @@ This Manual is located as Wiki at https://github.com/egzumer/uv-k5-firmware-cust
 If you have a _suggestion to add to this Wiki_, please report the suggestion here under [Discussion](https://github.com/egzumer/uv-k5-firmware-custom/discussions).
 
 # Chapters
- AANPASSEN
+
 * [Radio operation](https://github.com/egzumer/uv-k5-firmware-custom/wiki/Radio-operation)
 * [Radio operation](https://github.com/ErikS-web/Wiki-test/wiki/Radio-operation) Adapted for TEST
 
