@@ -7,18 +7,24 @@ This Manual is located as Wiki at https://github.com/egzumer/uv-k5-firmware-cust
 If you have a _suggestion to add to this Wiki_, please report the suggestion here under [Discussion](https://github.com/egzumer/uv-k5-firmware-custom/discussions).
 
 # Chapters
-
+ AANPASSEN
 * [Radio operation](https://github.com/egzumer/uv-k5-firmware-custom/wiki/Radio-operation)
+* [Radio operation](https://github.com/ErikS-web/Wiki-test/wiki/Radio-operation) AANPASSEN
 
 * [Menu](https://github.com/egzumer/uv-k5-firmware-custom/wiki/Menu)
+* [Menu](https://github.com/ErikS-web/Wiki-test/wiki/Menu) AANPASSEN
 
 * [Button functions](https://github.com/egzumer/uv-k5-firmware-custom/wiki/Button-functions)
+* [Button functions](https://github.com/ErikS-web/Wiki-test/wiki/Button-functions) AANPASSEN
 
 * [Spectrum analyzer](https://github.com/egzumer/uv-k5-firmware-custom/wiki/Spectrum-analyzer)
+* [Spectrum analyzer](https://github.com/ErikS-web/Wiki-test/wiki/Spectrum-analyzer) AANPASSEN
 
 * [Flashing the firmware](https://github.com/egzumer/uv-k5-firmware-custom/wiki/Flashing-the-firmware)
+* [Flashing the firmware](https://github.com/ErikS-web/Wiki-test/wiki/Flashing-the-firmware) AANPASSEN
 
 * [Differences from QS stock firmware](https://github.com/egzumer/uv-k5-firmware-custom/wiki/Differences-from-QS-stock-firmware)
+* [Differences from QS stock firmware](https://github.com/ErikS-web/Wiki-test/wiki/Differences-from-QS-stock-firmware) AANPASSEN
 
 
 ![egzumer - display](https://github.com/egzumer/uv-k5-firmware-custom/assets/148579604/0ee03884-c7c3-4346-b338-15c9e8abd991)
