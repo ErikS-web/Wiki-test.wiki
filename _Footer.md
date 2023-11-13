@@ -1,1 +1,1 @@
-=> [Return to Home page](https://github.com/ErikS-web/Wiki-test/wiki) AANPASSEN
+=> [Return to Home page](https://github.com/ErikS-web/Wiki-test/wiki) Adapted for TEST
