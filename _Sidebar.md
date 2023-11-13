@@ -1,5 +1,7 @@
 # Chapters
 
+* [HOME](https://github.com/ErikS-web/Wiki-test/wiki) Adapted for TEST
+
 * [Radio operation](https://github.com/egzumer/uv-k5-firmware-custom/wiki/Radio-operation)
 * [Radio operation](https://github.com/ErikS-web/Wiki-test/wiki/Radio-operation) Adapted for TEST
 
