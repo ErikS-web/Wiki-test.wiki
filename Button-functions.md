@@ -79,7 +79,7 @@ On external PTT the TX waits until no RX-signal is received.
 
 * The 'PTT on the external microphone' works differently than the 'internal PTT' (side) button.
 > * - When pressing the PTT, the TX waits until no RX signal is received (observed with Internal PCB revision V1.4 and OK with V1.6). Works well when pressing the 'internal PTT'.
-> * - A DTMF-code or 1750Hz-tone  is cut off within a second. Works well when pressing the 'internal PTT'.
+> * - A DTMF-tone (key-press) or 1750Hz-tone (side button) is cut off within a second. Works well when pressing the 'internal PTT'.
 
 # Custom button functions
 3 buttons can have its function changed. To change the function go to menu:
