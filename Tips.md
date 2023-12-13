@@ -5,7 +5,7 @@ The adjustments I make as standard after flashing a radio...
 
 1 `Step` - step of the frequency (in kHz). Set it to 12.5 kHz
 
-13 `Demodu  - demodulator mode. Set it to FM
+13 `Demodu`  - demodulator mode. Set it to FM
 
 31 `Mic` - microphone sensitivity (+1.1dB .. +15.1dB). Set it to 15.1
 
