@@ -25,13 +25,14 @@ Buttons have functions assigned to them, these functions can be activated by eit
 ## `4 FC`
 * `F+` - turns on frequency and CTCSS copy mode, turn the scan on and start transmitting with the other radio, the frequency and CTCSS code will be detected, you can save those setting with `M` button
 * long press - same
-## `5 NOAA` ?????
+## `5 NOAA`
 * `F+` - turns on spectrum analyzer
-* long press - in channel mode toggles scan lists that the selected channel is assigned to. You will see `I` and `II` symbols changing on the right side of the channel label
+* long press
+  * in **channel mode** - activates Spectrum-analyzer of the channels
+  * in **frequency mode** - activates Spectrum-analyzer with centre frequency of the channel
 
-long press
-in channel mode - toggles scan lists that the selected channel is assigned to. You will see I and II symbols changing on the right side of the channel label
-in frequency mode - activates [scan range function](https://github.com/egzumer/uv-k5-firmware-custom/wiki/Radio-operation#scan-frequency-range-function)
+???
+And NOT (can use [scan range feature](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#scan-frequency-range-function)) ???
 
 ## `6 H/M/L`
 * `F+` - toggles power levels for current channel
@@ -49,15 +50,17 @@ in frequency mode - activates [scan range function](https://github.com/egzumer/u
 * `F+` - turns on FM radio
 * long press - same
 
-If FM radio reception is active, it stops when a signal is received on a Frequency/Memory-channel. If that signal stops, the FM radio switches back on after a five seconds. Bij pressing side-button-`PTT` you also temporary interrupt FM-reception.
-
 ## `* SCAN`
 * short press - enters DTMF input mode
 * `F+` - turns on CTCSS scanner for current frequency
-* long press - in channel mode turns on channel scanner, in frequency mode turns on frequency scanner. When pressed while channel scan is in progress toggles scan lists 1/2/ALL
+* long press
+  * in channel mode turns on channel scanner
+  * in frequency mode turns on frequency scanner (can use [scan range feature](https://github.com/kamilsss655/uv-k5-firmware-custom/wiki/10-%E2%80%90-Radio-operation#scan-frequency-range-function))
+* When pressed while channel scan is in progress toggles scan lists 1/2/ALL
+
 ## `F # 🗝`
 * short press - toggles function option
-* long press - turns on/off key lock
+* long press - turns on/off key lock all the keys of the Front keypad
 
 # Side buttons
 
