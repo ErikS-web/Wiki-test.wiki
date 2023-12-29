@@ -13,11 +13,11 @@ Buttons have functions assigned to them, these functions can be activated by eit
 * Move Upward/Downward in Menu, Frequency, Settings, etc.
 ## `1 BAND`
 * `F+`
-  * in `frequency mode` - switches frequency bands 1-7, there is also band 7+ for >1GHz frequencies
-  * in `channel mode` - channel settings are copied to frequency mode
+  * in **frequency mode** - switches frequency bands 1-7, there is also band 7+ for >1GHz frequencies
+  * in **channel mode** - channel settings are copied to frequency mode
 * long press - same
 ## `2 A/B`
-* `F+` - switch main channel/vfo upper/lower (see arrow)
+* `F+` - switch main channel/vfo upper/lower (marked by `►`)
 * long press - same
 ## `3 VFO/MR`
 * `F+` - switch between frequency and channel modes
@@ -25,9 +25,14 @@ Buttons have functions assigned to them, these functions can be activated by eit
 ## `4 FC`
 * `F+` - turns on frequency and CTCSS copy mode, turn the scan on and start transmitting with the other radio, the frequency and CTCSS code will be detected, you can save those setting with `M` button
 * long press - same
-## `5 NOAA`
+## `5 NOAA` ?????
 * `F+` - turns on spectrum analyzer
 * long press - in channel mode toggles scan lists that the selected channel is assigned to. You will see `I` and `II` symbols changing on the right side of the channel label
+
+long press
+in channel mode - toggles scan lists that the selected channel is assigned to. You will see I and II symbols changing on the right side of the channel label
+in frequency mode - activates [scan range function](https://github.com/egzumer/uv-k5-firmware-custom/wiki/Radio-operation#scan-frequency-range-function)
+
 ## `6 H/M/L`
 * `F+` - toggles power levels for current channel
 * long press - same
